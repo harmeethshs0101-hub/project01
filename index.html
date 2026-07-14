@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HIGROOVE SYSTEMS | Modern IT Solutions</title>
+    <meta
+      name="description"
+      content="HIGROOVE SYSTEMS delivers cutting-edge website development, AI automation, cloud solutions, and business applications for ambitious brands."
+    />
+    <meta
+      name="keywords"
+      content="IT company, web development, AI solutions, cloud solutions, business automation, software development"
+    />
+    <meta name="author" content="HIGROOVE SYSTEMS" />
+    <meta property="og:title" content="HIGROOVE SYSTEMS | Modern IT Solutions" />
+    <meta
+      property="og:description"
+      content="Modern digital solutions for innovation-driven businesses."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://images.unsplash.com/photo-1516321497487-e288fb19713f?auto=format&fit=crop&w=1200&q=80" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="HIGROOVE SYSTEMS | Modern IT Solutions" />
+    <meta name="twitter:description" content="Modern digital solutions for innovation-driven businesses." />
+    <link rel="canonical" href="https://www.higroovesystems.com/" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2300E5FF'/%3E%3Cpath d='M20 20h24v8H28v8h12v8H28v8h16v8H20z' fill='%23000000'/%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.css" rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.1/aos.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <div class="preloader" id="preloader" aria-label="Page loading">
+      <div class="preloader__ring"></div>
+      <p>Preparing your digital experience...</p>
+    </div>
+
+    <div class="progress-bar" id="progressBar" aria-hidden="true"></div>
+
+    <a class="skip-link" href="#mainContent">Skip to content</a>
+
+    <header class="site-header" id="top">
+      <nav class="navbar navbar-expand-lg navbar-dark" aria-label="Primary navigation">
+        <div class="container">
+          <a class="navbar-brand" href="#home">
+            <img src="assets/icons/favicon.svg" alt="HIGROOVE SYSTEMS logo" />
+            <span>HIGROOVE SYSTEMS</span>
+          </a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+            aria-controls="navbarNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+              <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+              <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+              <li class="nav-item"><a class="nav-link" href="#testimonials">Testimonials</a></li>
+              <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+              <li class="nav-item"><a class="nav-link" href="#support">Support</a></li>
+            </ul>
+            <a class="btn btn-primary ms-lg-3" href="#contact">Let's Talk</a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main id="mainContent">
+      <section id="home" class="hero section-padding">
+        <div class="hero__bg" aria-hidden="true"></div>
+        <canvas class="hero__particles" id="heroParticles"></canvas>
+        <div class="container">
+          <div class="row align-items-center gy-5">
+            <div class="col-lg-7" data-aos="fade-right">
+              <span class="eyebrow">Digital transformation studio</span>
+              <h1 class="hero-title">
+                Transforming Ideas Into <span class="text-gradient">Digital Innovation</span>
+              </h1>
+              <p class="hero-subtitle">
+                We design premium web platforms, AI-driven automation, and scalable cloud experiences that accelerate growth and deliver real business impact.
+              </p>
+              <div class="hero__typing">
+                <span class="typing-label">We build</span>
+                <span class="typed-text" id="typedText"></span>
+              </div>
+              <div class="hero__actions">
+                <a href="#projects" class="btn btn-primary">Explore Projects</a>
+                <a href="#contact" class="btn btn-outline">Contact Us</a>
+              </div>
+              <div class="hero__badges">
+                <span class="badge-pill"><i class="bi bi-check2-circle"></i> SEO Ready</span>
+                <span class="badge-pill"><i class="bi bi-check2-circle"></i> Fast Delivery</span>
+                <span class="badge-pill"><i class="bi bi-check2-circle"></i> 24/7 Support</span>
+              </div>
+            </div>
+            <div class="col-lg-5" data-aos="fade-left">
+              <div class="hero__visual glass-card">
+                <img src="assets/images/hero-illustration.svg" alt="Modern tech workflow illustration" loading="lazy" />
+                <div class="floating-card card-1">
+                  <i class="bi bi-cpu"></i>
+                  <span>AI Automations</span>
+                </div>
+                <div class="floating-card card-2">
+                  <i class="bi bi-cloud-arrow-up"></i>
+                  <span>Cloud Ready</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section-padding">
+        <div class="container">
+          <div class="section-heading" data-aos="fade-up">
+            <span class="eyebrow">About us</span>
+            <h2>We blend strategy, design, and engineering into digital platforms that scale.</h2>
+            <p>HIGROOVE SYSTEMS is a forward-thinking technology partner helping ambitious companies modernize operations and win in the digital era.</p>
+          </div>
+          <div class="row gy-4 mt-3">
+            <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="100">
+              <div class="info-card glass-card">
+                <h3>Mission</h3>
+                <p>To turn bold ideas into secure, beautiful, and high-performing digital products.</p>
+              </div>
+            </div>
+            <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="150">
+              <div class="info-card glass-card">
+                <h3>Vision</h3>
+                <p>To become the go-to digital innovation partner for brands shaping tomorrow.</p>
+              </div>
+            </div>
+            <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="200">
+              <div class="info-card glass-card">
+                <h3>Core Values</h3>
+                <p>Integrity, creativity, agility, measurable outcomes, and long-term partnership.</p>
+              </div>
+            </div>
+            <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="250">
+              <div class="info-card glass-card">
+                <h3>Delivery</h3>
+                <p>From concept to launch, we ensure performance, security, and maintainability.</p>
+              </div>
+            </div>
+          </div>
+          <div class="counters row gy-4 mt-4">
+            <div class="col-lg-3 col-md-6" data-aos="zoom-in">
+              <div class="counter-card glass-card">
+                <h3 class="counter" data-target="10">0</h3>
+                <p>Years Experience</p>
+              </div>
+            </div>
+            <div class="col-lg-3 col-md-6" data-aos="zoom-in" data-aos-delay="100">
+              <div class="counter-card glass-card">
+                <h3 class="counter" data-target="500">0</h3>
+                <p>Projects</p>
+              </div>
+            </div>
+            <div class="col-lg-3 col-md-6" data-aos="zoom-in" data-aos-delay="150">
+              <div class="counter-card glass-card">
+                <h3 class="counter" data-target="200">0</h3>
+                <p>Clients</p>
+              </div>
+            </div>
+            <div class="col-lg-3 col-md-6" data-aos="zoom-in" data-aos-delay="200">
+              <div class="counter-card glass-card">
+                <h3 class="counter" data-target="25">0</h3>
+                <p>Experts</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="services" class="section-padding">
+        <div class="container">
+          <div class="section-heading" data-aos="fade-up">
+            <span class="eyebrow">Services</span>
+            <h2>Full-spectrum digital services tailored for modern businesses.</h2>
+            <p>We create powerful digital experiences that improve operations and delight users.</p>
+          </div>
+          <div class="row gy-4 mt-3">
+            <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="100">
+              <div class="service-card glass-card">
+                <i class="bi bi-window-stack"></i>
+                <h3>Web Development</h3>
+                <p>High-performance websites built for branding, engagement, and growth.</p>
+                <a href="#contact" class="btn btn-link">Learn More</a>
+              </div>
+            </div>
+            <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="150">
+              <div class="service-card glass-card">
+                <i class="bi bi-phone"></i>
+                <h3>Mobile Apps</h3>
+                <p>Native and cross-platform apps that keep your users connected anywhere.</p>
+                <a href="#contact" class="btn btn-link">Learn More</a>
+              </div>
+            </div>
+            <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="200">
+              <div class="service-card glass-card">
+                <i class="bi bi-cpu"></i>
+                <h3>AI Automation</h3>
+                <p>Streamline workflows with automation, AI assistants, and predictive design.</p>
+                <a href="#contact" class="btn btn-link">Learn More</a>
+              </div>
+            </div>
+            <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="250">
+              <div class="service-card glass-card">
+                <i class="bi bi-cloud-arrow-up"></i>
+                <h3>Cloud Solutions</h3>
+                <p>Modern infrastructure and secure deployments that scale with confidence.</p>
+                <a href="#contact" class="btn btn-link">Learn More</a>
+              </div>
+            </div>
+            <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="300">
+              <div class="service-card glass-card">
+                <i class="bi bi-bar-chart-line"></i>
+                <h3>Power BI Dashboard</h3>
+                <p>Actionable insights through sleek dashboards and executive reporting.</p>
+                <a href="#contact" class="btn btn-link">Learn More</a>
+              </div>
+            </div>
+            <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="350">
+              <div class="service-card glass-card">
+                <i class="bi bi-wordpress"></i>
+                <h3>WordPress Development</h3>
+                <p>Flexible, secure, and polished WordPress experiences for content-driven brands.</p>
+                <a href="#contact" class="btn btn-link">Learn More</a>
+              </div>
+            </div>
+            <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
+              <div class="service-card glass-card">
+                <i class="bi bi-megaphone"></i>
+                <h3>Digital Marketing</h3>
+                <p>Grow your presence through performance campaigns and conversion-focused design.</p>
+                <a href="#contact" class="btn btn-link">Learn More</a>
+              </div>
+            </div>
+            <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="450">
+              <div class="service-card glass-card">
+                <i class="bi bi-robot"></i>
+                <h3>Business Automation</h3>
+                <p>Automate processes, cut overhead, and improve service delivery.</p>
+                <a href="#contact" class="btn btn-link">Learn More</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section-padding">
+        <div class="container">
+          <div class="section-heading" data-aos="fade-up">
+            <span class="eyebrow">Projects</span>
+            <h2>Selected work that demonstrates our craft and impact.</h2>
+            <p>From SaaS platforms to corporate portals, we deliver digital products with clarity and purpose.</p>
+          </div>
+          <div class="project-filters" data-aos="fade-up">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="website">Website</button>
+            <button class="filter-btn" data-filter="ai">AI</button>
+            <button class="filter-btn" data-filter="dashboard">Dashboard</button>
+            <button class="filter-btn" data-filter="automation">Automation</button>
+          </div>
+          <div class="row gy-4 mt-2">
+            <div class="col-lg-4 col-md-6 project-item" data-category="website" data-aos="fade-up">
+              <div class="project-card glass-card">
+                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=80" alt="Corporate website showcase" loading="lazy" />
+                <div class="project-card__content">
+                  <h3>Northstar Studio</h3>
+                  <p>Technology • SEO • UI/UX</p>
+                  <a href="#contact" class="btn btn-link">View Details</a>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-6 project-item" data-category="ai" data-aos="fade-up" data-aos-delay="100">
+              <div class="project-card glass-card">
+                <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=900&q=80" alt="AI platform showcase" loading="lazy" />
+                <div class="project-card__content">
+                  <h3>Nova AI Copilot</h3>
+                  <p>AI • Automation • Analytics</p>
+                  <a href="#contact" class="btn btn-link">View Details</a>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-6 project-item" data-category="dashboard" data-aos="fade-up" data-aos-delay="150">
+              <div class="project-card glass-card">
+                <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=900&q=80" alt="Business dashboard showcase" loading="lazy" />
+                <div class="project-card__content">
+                  <h3>Pulse Dashboard</h3>
+                  <p>Power BI • KPI • Reporting</p>
+                  <a href="#contact" class="btn btn-link">View Details</a>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-6 project-item" data-category="automation" data-aos="fade-up" data-aos-delay="200">
+              <div class="project-card glass-card">
+                <img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=900&q=80" alt="Workflow automation showcase" loading="lazy" />
+                <div class="project-card__content">
+                  <h3>FlowForge</h3>
+                  <p>Automation • Integration • Ops</p>
+                  <a href="#contact" class="btn btn-link">View Details</a>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-6 project-item" data-category="website" data-aos="fade-up" data-aos-delay="250">
+              <div class="project-card glass-card">
+                <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80" alt="Creative agency website showcase" loading="lazy" />
+                <div class="project-card__content">
+                  <h3>Pixel Arc</h3>
+                  <p>Creative • Performance • CMS</p>
+                  <a href="#contact" class="btn btn-link">View Details</a>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-6 project-item" data-category="dashboard" data-aos="fade-up" data-aos-delay="300">
+              <div class="project-card glass-card">
+                <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=80" alt="Analytics dashboard showcase" loading="lazy" />
+                <div class="project-card__content">
+                  <h3>Insight Lab</h3>
+                  <p>Analytics • Data • Visualization</p>
+                  <a href="#contact" class="btn btn-link">View Details</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="why-us" class="section-padding">
+        <div class="container">
+          <div class="section-heading" data-aos="fade-up">
+            <span class="eyebrow">Why choose us</span>
+            <h2>We combine deep expertise with a thoughtful delivery experience.</h2>
+            <p>Every engagement is built with speed, quality, and strategic clarity in mind.</p>
+          </div>
+          <div class="row gy-4 mt-3 align-items-center">
+            <div class="col-lg-6" data-aos="fade-right">
+              <div class="timeline-list">
+                <div class="timeline-item glass-card">
+                  <i class="bi bi-people"></i>
+                  <div>
+                    <h3>Professional Team</h3>
+                    <p>Experienced strategists, developers, designers, and project managers.</p>
+                  </div>
+                </div>
+                <div class="timeline-item glass-card">
+                  <i class="bi bi-lightning-charge"></i>
+                  <div>
+                    <h3>Latest Technology</h3>
+                    <p>We build with modern stacks, scalable architecture, and future-ready tooling.</p>
+                  </div>
+                </div>
+                <div class="timeline-item glass-card">
+                  <i class="bi bi-stopwatch"></i>
+                  <div>
+                    <h3>Fast Delivery</h3>
+                    <p>Efficient workflows and clear sprints help us ship on time without compromise.</p>
+                  </div>
+                </div>
+                <div class="timeline-item glass-card">
+                  <i class="bi bi-headset"></i>
+                  <div>
+                    <h3>24x7 Support</h3>
+                    <p>Round-the-clock support, maintenance, and proactive improvements.</p>
+                  </div>
+                </div>
+                <div class="timeline-item glass-card">
+                  <i class="bi bi-shield-check"></i>
+                  <div>
+                    <h3>Quality Assurance</h3>
+                    <p>Every release is tested, validated, and optimized for long-term performance.</p>
+                  </div>
+                </div>
+                <div class="timeline-item glass-card">
+                  <i class="bi bi-tags"></i>
+                  <div>
+                    <h3>Affordable Pricing</h3>
+                    <p>Flexible packages that help growing businesses invest wisely.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-6" data-aos="fade-left">
+              <div class="glass-card feature-spotlight">
+                <h3>Trusted by growth-focused brands</h3>
+                <p>We put people first, solve complex challenges, and create experiences that convert.</p>
+                <ul>
+                  <li>Product strategy and discovery workshops</li>
+                  <li>Custom software and integrations</li>
+                  <li>Performance optimization and reliability</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="testimonials" class="section-padding">
+        <div class="container">
+          <div class="section-heading" data-aos="fade-up">
+            <span class="eyebrow">Testimonials</span>
+            <h2>What our clients say about working with us.</h2>
+          </div>
+          <div class="swiper testimonials-slider mt-5" data-aos="fade-up">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <div class="testimonial-card glass-card">
+                  <div class="testimonial-card__top">
+                    <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80" alt="Client portrait" loading="lazy" />
+                    <div>
+                      <h3>Amelia Ross</h3>
+                      <p>Founder, Northstar Studio</p>
+                    </div>
+                  </div>
+                  <div class="stars">
+                    <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                  </div>
+                  <p>They turned our concept into a polished digital platform that our clients love. The collaboration was seamless and strategic.</p>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="testimonial-card glass-card">
+                  <div class="testimonial-card__top">
+                    <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80" alt="Client portrait" loading="lazy" />
+                    <div>
+                      <h3>David Chen</h3>
+                      <p>COO, FlowForge</p>
+                    </div>
+                  </div>
+                  <div class="stars">
+                    <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i>
+                  </div>
+                  <p>Professional, fast, and incredibly thoughtful. Our internal automation now runs with a level of clarity we never had before.</p>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="testimonial-card glass-card">
+                  <div class="testimonial-card__top">
+                    <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=300&q=80" alt="Client portrait" loading="lazy" />
+                    <div>
+                      <h3>Leah Bennett</h3>
+                      <p>Marketing Lead, Pulse Labs</p>
+                    </div>
+                  </div>
+                  <div class="stars">
+                    <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                  </div>
+                  <p>Our new platform looks premium and performs beautifully. The team delivered more than we expected.</p>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-pagination"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-padding">
+        <div class="container">
+          <div class="cta-box glass-card" data-aos="zoom-in">
+            <h2>Ready to build your next project?</h2>
+            <p>Let’s create something ambitious, polished, and built to grow with your business.</p>
+            <a href="#contact" class="btn btn-primary">Get Started</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section-padding">
+        <div class="container">
+          <div class="section-heading" data-aos="fade-up">
+            <span class="eyebrow">Contact</span>
+            <h2>Let’s start a conversation about your next digital milestone.</h2>
+          </div>
+          <div class="row gy-4 mt-3">
+            <div class="col-lg-7" data-aos="fade-right">
+              <div class="contact-card glass-card">
+                <form id="contactForm" novalidate>
+                  <div class="row g-3">
+                    <div class="col-md-6">
+                      <label class="form-label" for="name">Name</label>
+                      <input class="form-control" id="name" name="name" type="text" required />
+                    </div>
+                    <div class="col-md-6">
+                      <label class="form-label" for="email">Email</label>
+                      <input class="form-control" id="email" name="email" type="email" required />
+                    </div>
+                    <div class="col-md-6">
+                      <label class="form-label" for="phone">Phone</label>
+                      <input class="form-control" id="phone" name="phone" type="tel" required />
+                    </div>
+                    <div class="col-md-6">
+                      <label class="form-label" for="company">Company</label>
+                      <input class="form-control" id="company" name="company" type="text" />
+                    </div>
+                    <div class="col-12">
+                      <label class="form-label" for="subject">Subject</label>
+                      <input class="form-control" id="subject" name="subject" type="text" required />
+                    </div>
+                    <div class="col-12">
+                      <label class="form-label" for="message">Message</label>
+                      <textarea class="form-control" id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <div class="col-12">
+                      <button class="btn btn-primary" type="submit">Send Message</button>
+                    </div>
+                    <div class="col-12">
+                      <div class="form-status" id="formStatus" role="alert" aria-live="polite"></div>
+                    </div>
+                  </div>
+                </form>
+              </div>
+            </div>
+            <div class="col-lg-5" data-aos="fade-left">
+              <div class="contact-card glass-card">
+                <h3>Company Details</h3>
+                <ul class="contact-list">
+                  <li><i class="bi bi-envelope"></i> hello@higroovesystems.com</li>
+                  <li><i class="bi bi-telephone"></i> +1 (800) 555-0148</li>
+                  <li><i class="bi bi-geo-alt"></i> 789 Innovation Avenue, Austin, TX</li>
+                </ul>
+                <div class="map-placeholder">
+                  <i class="bi bi-geo-fill"></i>
+                  <p>Interactive map placeholder</p>
+                </div>
+                <div class="social-links">
+                  <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                  <a href="#" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+                  <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="support" class="section-padding">
+        <div class="container">
+          <div class="section-heading" data-aos="fade-up">
+            <span class="eyebrow">Support</span>
+            <h2>Reliable help whenever you need it.</h2>
+            <p>From onboarding to scaling, our support team is ready to assist.</p>
+          </div>
+          <div class="row gy-4 mt-3">
+            <div class="col-lg-7" data-aos="fade-right">
+              <div class="accordion support-accordion" id="supportAccordion">
+                <div class="accordion-item glass-card">
+                  <h3 class="accordion-header" id="faqOne">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                      How quickly can you start a project?
+                    </button>
+                  </h3>
+                  <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="faqOne" data-bs-parent="#supportAccordion">
+                    <div class="accordion-body">We can kickoff most engagements within a few business days and provide a clear roadmap immediately.</div>
+                  </div>
+                </div>
+                <div class="accordion-item glass-card">
+                  <h3 class="accordion-header" id="faqTwo">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                      Do you support post-launch maintenance?
+                    </button>
+                  </h3>
+                  <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="faqTwo" data-bs-parent="#supportAccordion">
+                    <div class="accordion-body">Yes. We offer support plans for optimization, updates, monitoring, and ongoing feature work.</div>
+                  </div>
+                </div>
+                <div class="accordion-item glass-card">
+                  <h3 class="accordion-header" id="faqThree">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                      Can you work with existing systems?
+                    </button>
+                  </h3>
+                  <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="faqThree" data-bs-parent="#supportAccordion">
+                    <div class="accordion-body">Absolutely. We regularly integrate with CRM, ERP, analytics, and custom APIs.</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-5" data-aos="fade-left">
+              <div class="row gy-3">
+                <div class="col-12">
+                  <div class="support-card glass-card">
+                    <i class="bi bi-chat-dots"></i>
+                    <h3>Live Chat</h3>
+                    <p>Talk to us in real time for urgent questions.</p>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <div class="support-card glass-card">
+                    <i class="bi bi-envelope-open"></i>
+                    <h3>Email Support</h3>
+                    <p>Send detailed requests and receive a fast response.</p>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <div class="support-card glass-card">
+                    <i class="bi bi-telephone"></i>
+                    <h3>Call Support</h3>
+                    <p>Book a consultation with our specialists.</p>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <div class="support-card glass-card">
+                    <i class="bi bi-book"></i>
+                    <h3>Documentation</h3>
+                    <p>Access onboarding notes, implementation guides, and best practices.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="row gy-4">
+          <div class="col-lg-3 col-md-6">
+            <h3>HIGROOVE SYSTEMS</h3>
+            <p>Modern digital solutions built for growth, performance, and innovation.</p>
+            <div class="social-links">
+              <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+              <a href="#" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+              <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="#home">Home</a></li>
+              <li><a href="#about">About</a></li>
+              <li><a href="#projects">Projects</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <h4>Services</h4>
+            <ul>
+              <li><a href="#services">Web Development</a></li>
+              <li><a href="#services">AI Automation</a></li>
+              <li><a href="#services">Cloud Solutions</a></li>
+              <li><a href="#services">Power BI</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <h4>Newsletter</h4>
+            <p>Subscribe for product stories, insights, and updates.</p>
+            <form class="newsletter-form">
+              <input type="email" placeholder="Email address" aria-label="Email address" />
+              <button type="submit" class="btn btn-primary">Join</button>
+            </form>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>© 2026 HIGROOVE SYSTEMS. All Rights Reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+      <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <div class="floating-assistant" id="assistantWidget" aria-live="polite">
+      <button class="assistant-toggle" id="assistantToggle" type="button" aria-expanded="false" aria-label="Open AI assistant">
+        <i class="bi bi-robot"></i>
+      </button>
+      <div class="assistant-card">
+        <div class="assistant-header">
+          <div class="assistant-avatar">🤖</div>
+          <div>
+            <h3>AI Assistant</h3>
+            <p>Growth partner</p>
+          </div>
+        </div>
+        <p>Hello! Welcome! Would you like to grow your business with AI tech? Connect us now.</p>
+        <a href="#contact" class="btn btn-primary">Connect Us</a>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.1/aos.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.4.1/lib/typed.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/animation.js"></script>
+    <script src="js/slider.js"></script>
+  </body>
+</html>

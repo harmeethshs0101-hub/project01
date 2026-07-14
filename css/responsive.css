@@ -1,0 +1,80 @@
+/* =========================================================
+   Responsive styles
+========================================================= */
+@media (max-width: 991px) {
+  .navbar-collapse {
+    background: rgba(5, 5, 5, 0.85);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 18px;
+    margin-top: 1rem;
+    padding: 1rem;
+  }
+
+  .navbar-nav {
+    margin-bottom: 0.75rem;
+  }
+
+  .hero {
+    min-height: auto;
+    padding-top: 5rem;
+  }
+
+  .hero__visual {
+    margin-top: 1rem;
+  }
+}
+
+@media (max-width: 767px) {
+  .section-padding {
+    padding: 5rem 0;
+  }
+
+  .hero-title {
+    font-size: 2.2rem;
+  }
+
+  .hero__actions {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .floating-card {
+    position: static;
+    margin-top: 0.8rem;
+    display: inline-flex;
+  }
+
+  .hero__visual {
+    padding: 0.85rem;
+  }
+
+  .cta-box,
+  .contact-card,
+  .service-card,
+  .testimonial-card,
+  .project-card {
+    padding: 1.2rem;
+  }
+}
+
+@media (max-width: 575px) {
+  .navbar-brand span {
+    font-size: 0.95rem;
+  }
+
+  .hero-title {
+    font-size: 1.9rem;
+  }
+
+  .section-heading h2 {
+    font-size: 1.6rem;
+  }
+
+  .newsletter-form {
+    flex-direction: column;
+  }
+
+  .newsletter-form button {
+    width: 100%;
+  }
+}
